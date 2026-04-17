@@ -32,7 +32,7 @@ This license does not grant ownership of the Software.
 The User shall NOT:
 
 * Copy, modify, adapt, or create derivative works of the Software
-* Reverse engineer, decompile, disassemble, or attempt to extract source code
+* Reverse engineer, decompile, disassemble, or attempt to extract source code, except to the extent such restriction is prohibited by applicable law
 * Redistribute, sublicense, sell, lease, rent, or otherwise transfer the Software
 * Use the Software to develop or assist in developing a competing product
 * Remove, alter, or obscure any proprietary notices or branding
@@ -76,7 +76,7 @@ Upon termination, the User must:
 
 ## 7. DISCLAIMER OF WARRANTIES
 
-THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO:
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO:
 
 * MERCHANTABILITY
 * FITNESS FOR A PARTICULAR PURPOSE
